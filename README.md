@@ -40,6 +40,7 @@ Open source projects that use `@faker-js/faker` as a dependency. You can go to t
 - [keycloak](https://github.com/keycloak/keycloak) - Open Source Identity and Access Management For Modern Applications and Services.
 - [langchainjs](https://github.com/langchain-ai/langchainjs) - Building applications with LLMs through composability.
 - [lucid](https://github.com/adonisjs/lucid) - AdonisJS SQL ORM. Supports PostgreSQL, MySQL, MSSQL, Redshift, SQLite and many more.
+- [Make, Believe](https://matthewmayer.github.io/make-believe/) - Nine standalone, client-side demo web apps generated live in the browser with `@faker-js/faker`, with hover-to-inspect method tooltips.
 - [mantine-datatable](https://github.com/icflorescu/mantine-datatable) - The table component for your Mantine data-rich applications, supporting asynchronous data loading, column sorting, custom cell data rendering, context menus, nesting, Gmail-style batch row selection, dark theme, and more.
 - [mantine-react-table](https://github.com/KevinVandy/mantine-react-table) - A fully featured Mantine V5 implementation of TanStack React Table V8, forked from Material React Table.
 - [material-react-table](https://github.com/KevinVandy/material-react-table) - A fully featured Material UI V5 implementation of TanStack React Table V8, written from the ground up in TypeScript.
